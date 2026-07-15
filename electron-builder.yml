@@ -1,0 +1,22 @@
+appId: com.phonecontrol.desktop
+productName: Phone Control
+directories:
+  output: release
+  buildResources: resources
+files:
+  - dist/**/*
+  - package.json
+  - resources/binaries/**/*
+asar: true
+win:
+  signAndEditExecutable: false
+  verifyUpdateCodeSignature: false
+  target:
+    - nsis
+  artifactName: Phone-Control-${version}-${arch}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  shortcutName: Phone Control
